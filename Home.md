@@ -8,7 +8,8 @@
 | Rotate right | Up arrow    |
 | Slow drop    | Down arrow  |
 | Speed drop   | Space       |
-| Pause game   | P key       |
+| Pause game   | p key       |
+| get next     | z key       |
 
 ## Figure
 - Music: Tell me.mid
