@@ -12,4 +12,7 @@
 | get next     | z key       |
 
 ## Figure
-- Music: Tell me.mid
+- Music> Tell me.mid
+  (Mute/ Unmute)
+- Main menu > start game, high score
+- 
