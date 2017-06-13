@@ -16,9 +16,10 @@
 
 ## 특성
 - ### 메인 메뉴 >
-게임시작, 음소거 기능, 최고점수 알려주기, 조작법 설명, 게임 종료
+   게임시작, 음소거 기능, 최고점수 알려주기, 조작법 설명, 게임 종료
 ![](https://github.com/hjoo5/2017OSD_GAME/blob/master/Picture/startscreen.PNG)
-- ### 게임 안에서 > 게임점수, 게임 최고점수, 게임 레벨, 다음 블록
+- ### 게임 안에서 >
+   게임점수, 게임 최고점수, 게임 레벨, 다음 블록으로 바꾸기
 ![](https://github.com/hjoo5/2017OSD_GAME/blob/master/Picture/gamescreen.PNG)
 - ### 게임 정지 화면 >
 ![](https://github.com/hjoo5/2017OSD_GAME/blob/master/Picture/pause.PNG)
