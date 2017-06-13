@@ -14,5 +14,4 @@
 ## Figure
 - Music> Tell me.mid
   (Mute/ Unmute)
-- Main menu > start game, high score
-- 
+- Main menu > start game, Mute,  
