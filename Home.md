@@ -31,7 +31,6 @@
 - ### 조작법 설명 >
 ![](https://github.com/hjoo5/2017OSD_GAME/blob/master/Picture/instruction.PNG)
 
-
 ## 부족한 부분
 - 메뉴를 선택하고 메인메뉴로 넘어갈 때, 화면에 이전 메뉴 화면이 남아있다.
 - 메뉴를 번호로만 선택할 수 있다. 방향키로 이동하여 선택하는 방법을 추가하고 싶다.
