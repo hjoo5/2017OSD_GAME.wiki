@@ -46,7 +46,7 @@ pygame으로 만들어져있는 Tetris 게임에 원하는 기능을 추가하�
 - ### 음악 > Tell me.mid (음소거 기능)
 ![](https://github.com/hjoo5/2017OSD_GAME/blob/master/Picture/mute.PNG)
 
-   음악을 듣고싶지않다면 1번을 누르고 3. back을 눌러서 메인메뉴로 돌아가자!
+   음악을 듣고 싶지 않다면 1번을 누르고 3. back을 눌러서 메인메뉴로 돌아가자!
 
    (1.Mute/2.Unmute를 선택하게 되면 음소거 변수의 값이 바뀌고, 게임이 시작될 때 음소거 변수의 값을 확인하여 음악설정을 한다.)
    
